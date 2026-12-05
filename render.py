@@ -381,7 +381,7 @@ MEDIUM = [
          tag="CONFIRMED", source="Reuters", pin=(12.5, 41.9)),
     dict(num=13, region="GAMBIA", key="gambia",
          headline="Gambia votes tomorrow; Barrow seeks a third term",
-         body="Campaigning ended Wednesday; a third term is disputed.",
+         body="Campaigning ended Thursday; a third term is disputed.",
          tag="CONFIRMED", source="Reuters", pin=(-16.6, 13.45)),
 ]
 ALSO = [
@@ -410,7 +410,7 @@ KPIS = [
     ("-6,000", "US PAYROLLS", "Nov, vs +86k exp."),
     ("$48,264", "BITCOIN", "below $50k (CMC)"),
     ("-7.81%", "NVIDIA", "to $138.81"),
-    ("6.00%", "INDIA RATE", "RBI holds"),
+    ("6.00%", "INDIA RATE", "RBI hikes +50bp"),
     ("10,976", "FTSE CLOSE", "record high"),
 ]
 DATE_CHECK = ("DATE CHECK — Not 4 December, so left out: Warren Buffett died Tue 1 Dec "
